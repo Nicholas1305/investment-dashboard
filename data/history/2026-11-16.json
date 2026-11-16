@@ -1,0 +1,271 @@
+{
+  "generated_at": "2026-11-16T14:27:31.038607+00:00",
+  "fear_greed": {
+    "current": {
+      "value": 37.8,
+      "rating": "fear"
+    },
+    "previous_week": {
+      "value": 31.5,
+      "change": 6.3
+    },
+    "previous_month": {
+      "value": 18.2,
+      "change": 19.6
+    },
+    "subindicators": {
+      "sp500_momentum": {
+        "value": 14.6,
+        "rating": "extreme fear"
+      },
+      "vix_volatility": {
+        "value": 50,
+        "rating": "neutral"
+      }
+    }
+  },
+  "ecb": {
+    "ecb_main_rate": {
+      "current": {
+        "value": 2.65,
+        "since": "2026-09-16"
+      },
+      "previous": {
+        "value": 2.4,
+        "since": "2026-06-17"
+      }
+    },
+    "hicp_eu_yoy": {
+      "value": 1.9,
+      "date": "2025-12"
+    }
+  },
+  "fred": {
+    "fed_funds": {
+      "current": {
+        "range": "3.75-4.00",
+        "since": "2026-09-17"
+      },
+      "previous": {
+        "range": "3.50-3.75",
+        "since": "2026-05-01"
+      },
+      "change_bp": 25
+    },
+    "us_10y": {
+      "value": 5.1,
+      "date": "2026-11-12"
+    },
+    "us_2y": {
+      "value": 4.86,
+      "date": "2026-11-12"
+    },
+    "spread_10y_2y": {
+      "value": 0.24,
+      "date": "2026-11-12"
+    },
+    "cpi_us_yoy": {
+      "value": 4.1,
+      "date": "2026-10-01"
+    }
+  },
+  "commodities_fx": {
+    "gold_usd_oz": {
+      "value": 3868.7,
+      "date": "2026-11-16"
+    },
+    "wti_usd_bbl": {
+      "value": 87.22,
+      "date": "2026-11-16"
+    },
+    "eur_usd": {
+      "value": 1.1011,
+      "date": "2026-11-16"
+    }
+  },
+  "indices": [
+    {
+      "name": "S&P 500",
+      "ticker": "CSPX.L",
+      "1w": -0.04,
+      "1m": -2.57,
+      "ytd": 9.9,
+      "1y": 12.78,
+      "3y": 72.02,
+      "as_of": "2026-11-16"
+    },
+    {
+      "name": "NASDAQ-100",
+      "ticker": "EQQQ.DE",
+      "1w": 1.22,
+      "1m": -4.55,
+      "ytd": 16.79,
+      "1y": 16.2,
+      "3y": 72.35,
+      "as_of": "2026-11-16"
+    },
+    {
+      "name": "DAX",
+      "ticker": "EXS1.DE",
+      "1w": 1.8,
+      "1m": 4.31,
+      "ytd": 8.42,
+      "1y": 12.73,
+      "3y": 65.27,
+      "as_of": "2026-11-16"
+    },
+    {
+      "name": "STOXX Europe 600",
+      "ticker": "EXSA.DE",
+      "1w": 1.32,
+      "1m": 3.21,
+      "ytd": 11.72,
+      "1y": 16.15,
+      "3y": 46.12,
+      "as_of": "2026-11-16"
+    },
+    {
+      "name": "EURO STOXX 50",
+      "ticker": "EXW1.DE",
+      "1w": 1.39,
+      "1m": 2.81,
+      "ytd": 9.11,
+      "1y": 13.06,
+      "3y": 47.57,
+      "as_of": "2026-11-16"
+    },
+    {
+      "name": "MSCI World",
+      "ticker": "IWDA.AS",
+      "1w": 1.47,
+      "1m": -0.11,
+      "ytd": 16.93,
+      "1y": 18.82,
+      "3y": 66.62,
+      "as_of": "2026-11-16"
+    },
+    {
+      "name": "MSCI Emerging Mkts",
+      "ticker": "EIMI.L",
+      "1w": -2.19,
+      "1m": -6.62,
+      "ytd": 7.93,
+      "1y": 9.68,
+      "3y": 60.51,
+      "as_of": "2026-11-16"
+    },
+    {
+      "name": "Nikkei 225",
+      "ticker": "EXX1.DE",
+      "1w": 1.36,
+      "1m": 3.36,
+      "ytd": 12.17,
+      "1y": 25.84,
+      "3y": 163.93,
+      "as_of": "2026-11-16"
+    }
+  ],
+  "sectors": [
+    {
+      "name": "Information Technology",
+      "ticker": "XDWT.DE",
+      "1w": -0.3,
+      "1m": -8.13,
+      "ytd": 18.39,
+      "1y": 17.45,
+      "3y": 90.34,
+      "as_of": "2026-11-16"
+    },
+    {
+      "name": "Energy",
+      "ticker": "SPYW.DE",
+      "1w": 1.87,
+      "1m": 4.59,
+      "ytd": 15.62,
+      "1y": 18.72,
+      "3y": 46.21,
+      "as_of": "2026-11-16"
+    },
+    {
+      "name": "Industrials",
+      "ticker": "IS3R.DE",
+      "1w": 1.51,
+      "1m": -6.58,
+      "ytd": 12.13,
+      "1y": 14.67,
+      "3y": 72.89,
+      "as_of": "2026-11-16"
+    },
+    {
+      "name": "Health Care",
+      "ticker": "XDWH.DE",
+      "1w": 3.34,
+      "1m": 10.03,
+      "ytd": 26.43,
+      "1y": 27.19,
+      "3y": 45.03,
+      "as_of": "2026-11-16"
+    },
+    {
+      "name": "Financials",
+      "ticker": "XDWF.DE",
+      "1w": 2.31,
+      "1m": 5.48,
+      "ytd": 18.11,
+      "1y": 24.83,
+      "3y": 94.34,
+      "as_of": "2026-11-16"
+    },
+    {
+      "name": "Consumer Staples",
+      "ticker": "XDWS.DE",
+      "1w": 4.51,
+      "1m": 7.87,
+      "ytd": 26.65,
+      "1y": 26.52,
+      "3y": 40.8,
+      "as_of": "2026-11-16"
+    },
+    {
+      "name": "Consumer Discretionary",
+      "ticker": "XDWD.DE",
+      "1w": 1.43,
+      "1m": -0.12,
+      "ytd": 17.24,
+      "1y": 18.84,
+      "3y": 66.73,
+      "as_of": "2026-11-16"
+    },
+    {
+      "name": "Utilities",
+      "ticker": "XDWU.DE",
+      "1w": 2.03,
+      "1m": 6.62,
+      "ytd": 14.38,
+      "1y": 11.82,
+      "3y": 58.6,
+      "as_of": "2026-11-16"
+    },
+    {
+      "name": "Materials",
+      "ticker": "XDWM.DE",
+      "1w": -2.01,
+      "1m": -0.44,
+      "ytd": 17.45,
+      "1y": 24.9,
+      "3y": 40.89,
+      "as_of": "2026-11-16"
+    },
+    {
+      "name": "Communication Svcs",
+      "ticker": "XDWC.DE",
+      "1w": 0.96,
+      "1m": 6.23,
+      "ytd": 7.29,
+      "1y": 7.89,
+      "3y": 38.05,
+      "as_of": "2026-11-16"
+    }
+  ],
+  "errors": []
+}
